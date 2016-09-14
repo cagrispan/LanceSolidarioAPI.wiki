@@ -7,7 +7,7 @@ header:
 {
   "token": "STRING"
 }
-body
+body:
 {
   "street": "STRING",
   "number": "INTEGER",
