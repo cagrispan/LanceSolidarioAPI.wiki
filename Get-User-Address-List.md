@@ -28,7 +28,7 @@ body:
       "complement": "STRING",
       "neighborhood": "STRING",
       "city": "STRING",
-      "state: "STRING"
+      "state": "STRING"
     }
   ]
 }
