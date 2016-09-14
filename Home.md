@@ -4,12 +4,12 @@ Here you can check all the services provided by the API with expected requests a
 
 ## Available Routes
 
-### AUTH
+### Auth
 ```js
 server.post('/auth') //return token
 ```
 
-### USER
+### User
 ```js
 server.get('/users/:id') //return user
 server.put('/users/:id') //create or update user
