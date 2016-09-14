@@ -1,28 +1,30 @@
-Request
+### Request
 
 GET /users/:id/emails
 
+```json
 header:
 {
   "facebookid": "STRING",
   "token": "STRING"
 }
-Response
+
+```
+
+***
+
+### Response
 
 HTTP 200 Ok
-
+```json
 body: 
 {
   "facebookId": "STRING",
-  "address":[
+  "emails":[
     {
       "id": "INTEGER",
-      "street": "STRING",
-      "number": "INTEGER",
-      "complement": "STRING",
-      "neighborhood": "STRING",
-      "city": "STRING",
-      "state": "STRING"
+      "email": "STRING"
     }
   ]
 }
+```
