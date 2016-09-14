@@ -5,7 +5,7 @@ GET /users/:id
 ```json
 header:
 {
-  "facebookid": "STRING"
+  "facebookid": "STRING",
   "token": "STRING"
 }
 
@@ -19,9 +19,9 @@ HTTP 200 Ok
 ```json
 body: 
 {
-    "facebookId": "STRING"
-    "facebookToken": "STRING"
-    "name": "STRING"
+    "facebookId": "STRING",
+    "facebookToken": "STRING",
+    "name": "STRING",
     "birthday": "DATE"
 }
 ```
