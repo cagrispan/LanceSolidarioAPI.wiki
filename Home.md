@@ -77,3 +77,8 @@ server.get('/auctions/:id') //return auction
 ```js
 server.get('/auctions/:id/bids') //return bids array
 ```
+
+### Auction Product
+```js
+server.get('/auctions/:id/products') //return products array
+```
