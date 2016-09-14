@@ -5,7 +5,9 @@ Here you can check all the services provided by the API with expected requests a
 ## Available Routes
 
 ### AUTH
+```js
 server.post('/auth') //return token
+```
 
 ### USER
 server.get('/users/:id') //return user
