@@ -46,7 +46,7 @@ server.post('/users/:id/auctions') //create auction
 server.put('/users/:id/auctions/:id') //update auction
 ```
 
-### User Bid
+### User Bids
 ```js
 server.get('/users/:id/bids') //return bid array
 server.post('/users/:id/bids') //create bid
