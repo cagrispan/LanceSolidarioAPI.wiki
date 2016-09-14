@@ -8,7 +8,7 @@ header:
   "token": "STRING"
 }
 {
-  "id":INTEGER,
+  "id":"INTEGER",
   "email":"STRING"
 }
 
