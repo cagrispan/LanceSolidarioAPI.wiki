@@ -1,0 +1,21 @@
+### Request
+
+PUT /users/:id/emails/:id
+
+```json
+header:
+{
+  "token": "STRING"
+}
+{
+  "id":INTEGER,
+  "email":"STRING"
+}
+
+```
+
+***
+
+### Response
+
+HTTP 204 No Content
