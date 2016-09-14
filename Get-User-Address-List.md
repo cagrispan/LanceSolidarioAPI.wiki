@@ -1,6 +1,6 @@
 ### Request
 
-GET /users/:id
+GET /users/:id/address
 
 ```json
 header:
