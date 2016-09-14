@@ -5,7 +5,6 @@ GET /users/:id/telephones
 ```json
 header:
 {
-  "facebookid": "STRING",
   "token": "STRING"
 }
 
