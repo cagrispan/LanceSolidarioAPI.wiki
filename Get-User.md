@@ -5,7 +5,6 @@ GET /users/:id
 ```json
 header:
 {
-  "facebookid": "STRING",
   "token": "STRING"
 }
 
