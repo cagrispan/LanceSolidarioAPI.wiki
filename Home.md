@@ -85,5 +85,5 @@ server.get('/auctions/:id/products') //return products array
 
 ## Yet to Implement
 
-Route for Payment
-Route for Delivery
+- Route for Payment
+- Route for Delivery
