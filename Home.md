@@ -39,6 +39,8 @@ server.put('/users/:id/telephones/:id') //update telephone
 server.delete('/users/:id/telephones/:id') //delete telephone
 ```
 
+## Yet to Implement
+
 ### User Auctions
 ```js
 server.get('/users/:id/auctions') //return auctions array
@@ -83,7 +85,6 @@ server.get('/auctions/:id/bids') //return bids array
 server.get('/auctions/:id/products') //return products array
 ```
 
-## Yet to Implement
-
+### Also
 - Route for Payment
 - Route for Delivery
