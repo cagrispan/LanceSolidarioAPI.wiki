@@ -39,6 +39,13 @@ server.put('/users/:id/telephones/:id') //update telephone
 server.delete('/users/:id/telephones/:id') //delete telephone
 ```
 
+### User Products
+```js 
+server.get('/users/:id/products') //return products array
+server.post('/users/:id/products') //create product
+server.put('/users/:id/products/:id') //update product
+```
+
 ## Yet to Implement
 
 ### User Auctions
@@ -53,13 +60,6 @@ server.put('/users/:id/auctions/:id') //update auction
 server.get('/users/:id/bids') //return bid array
 server.post('/users/:id/bids') //create bid
 server.put('/users/:id/bids/:id') //update bid
-```
-
-### User Products
-```js 
-server.get('/users/:id/products') //return products array
-server.post('/users/:id/products') //create product
-server.put('/users/:id/products/:id') //update product
 ```
 
 ### User Purchases
