@@ -88,3 +88,4 @@ server.get('/auctions/:id/products') //return products array
 ### Also
 - Route for Payment
 - Route for Delivery
+- Route for Institution
