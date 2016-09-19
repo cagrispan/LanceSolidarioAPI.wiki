@@ -60,8 +60,6 @@ server.post('/users/:id/bids') //create bid
 server.put('/users/:id/bids/:id') //update bid
 ```
 
-## Yet to Implement
-
 ### User Purchases
 ```js
 server.get('/users/:id/purchases') //return purchases array
@@ -85,7 +83,8 @@ server.get('/auctions/:id/bids') //return bids array
 server.get('/auctions/:id/products') //return products array
 ```
 
-### Also
+## Yet to Implement
+
 - Route for Payment
 - Route for Delivery
 - Route for Institution
