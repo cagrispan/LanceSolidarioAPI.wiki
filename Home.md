@@ -46,8 +46,6 @@ server.post('/users/:id/products') //create product
 server.put('/users/:id/products/:id') //update product
 ```
 
-## Yet to Implement
-
 ### User Auctions
 ```js
 server.get('/users/:id/auctions') //return auctions array
@@ -61,6 +59,8 @@ server.get('/users/:id/bids') //return bid array
 server.post('/users/:id/bids') //create bid
 server.put('/users/:id/bids/:id') //update bid
 ```
+
+## Yet to Implement
 
 ### User Purchases
 ```js
