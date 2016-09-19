@@ -17,10 +17,10 @@ server.put('/users/:id') //create or update user
 
 ### User Address
 ```js
-server.get('/users/:id/address') //return address array
-server.post('/users/:id/address') //create address
-server.put('/users/:id/address/:id') //update address
-server.delete('/users/:id/address/:id') //delete address
+server.get('/users/:id/addresses') //return address array
+server.post('/users/:id/addresses') //create address
+server.put('/users/:id/addresses/:id') //update address
+server.delete('/users/:id/addresses/:id') //delete address
 ```
 
 ### User Emails
