@@ -87,7 +87,7 @@ server.get('/auctions/:id/products') //return products array
 ```js
 server.post('/users/:id/products/:id/images) //return image id
 server.get('/users/:id/products/:id/images') //return images array
-server.del('/users/:id/products/:id/images) //return 200
+server.del('/users/:id/products/:id/images/:id') //return 200
 ```
 
 ## Yet to Implement
