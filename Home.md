@@ -83,6 +83,13 @@ server.get('/auctions/:id/bids') //return bids array
 server.get('/auctions/:id/products') //return products array
 ```
 
+### Images
+```js
+server.post('/users/:id/products/:id/images) //return image id
+server.get('/users/:id/products/:id/images') //return images array
+server.del('/users/:id/products/:id/images) //return 200
+```
+
 ## Yet to Implement
 
 - Route for Payment
