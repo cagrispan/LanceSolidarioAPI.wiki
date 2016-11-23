@@ -42,8 +42,14 @@ server.delete('/users/:id/telephones/:id') //delete telephone
 ### User Products
 ```js 
 server.get('/users/:id/products') //return products array
+server.get('/users/:facebookId/products/:productId') //return a product
 server.post('/users/:id/products') //create product
 server.put('/users/:id/products/:id') //update product
+```
+
+### User Product Auctions
+```js
+server.get('/users/:facebookId/products/:productId/auctions') //return auction array
 ```
 
 ### User Auctions
@@ -63,6 +69,9 @@ server.put('/users/:id/bids/:id') //update bid
 ### User Purchases
 ```js
 server.get('/users/:id/purchases') //return purchases array
+server.get('/users/:facebookId/purchases/:purchaseId') //return a purchase
+server.get('/users/:facebookId/purchases/:purchaseId/donors/:donorsId') //return an user
+server.get('/purchases/:reference') //return a purchase
 server.post('/users/:id/purchases') //create purchase
 server.put('/users/:id/purchases/:id') //update purchase
 ```
@@ -71,6 +80,7 @@ server.put('/users/:id/purchases/:id') //update purchase
 ```js
 server.get('/auctions') //return auctions array
 server.get('/auctions/:id') //return auction
+server.get('/auctions/:auctionId/purchases') //return purchase array
 ```
 
 ### Auction Bids
@@ -90,10 +100,7 @@ server.get('/users/:id/products/:id/images') //return images array
 server.del('/users/:id/products/:id/images/:id') //return 200
 ```
 
-## Yet to Implement
-
-- Route for Payment
-- Route for Delivery
-- Route for Institution
-- Image for Product
+### Institutions
+server.get('/institutions/') //return institutions array
+server.get('/institutions/:institutionId') // return an institution
 
